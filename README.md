@@ -10,6 +10,8 @@
 - **Idiomatic MyGo API**: `View()` returns a `ui.Element` directly, supporting custom sizes, colors, original multi-color rendering, and standard chaining (`.Style(...)`, `.OnClick(...)`, etc.).
 - **Built-in Icon Gallery Demo**: Includes an interactive browser with search, style filtering, responsive wrapping, and infinite scroll.
 
+![](screenshot/example.png)
+
 ## Installation
 
 ```bash
